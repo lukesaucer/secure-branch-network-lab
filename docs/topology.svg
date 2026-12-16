@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="800" viewBox="0 0 1160 800" role="img" aria-label="Network topology of the Secure Branch Network Lab">
+<rect width="1160" height="800" fill="#FFFFFF"/>
+<text x="580.0" y="34" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2937" text-anchor="middle">Secure Branch Network Lab: topology</text>
+<rect x="300" y="52" width="560" height="132" rx="14" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="316" y="78" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6B7280" text-anchor="start">Simulated internet</text>
+<rect x="20" y="236" width="760" height="540" rx="14" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="36" y="262" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1D4ED8" text-anchor="start">HQ: Kingston, NY</text>
+<rect x="800" y="236" width="340" height="540" rx="14" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+<text x="816" y="262" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#15803D" text-anchor="start">Branch: New Paltz, NY</text>
+<line x1="450" y1="122" x2="720" y2="122" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="122" x2="450" y2="330" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="330" x2="970" y2="330" stroke="#6B7280" stroke-width="2.5"/>
+<line x1="450" y1="330" x2="450" y2="490" stroke="#6B7280" stroke-width="3"/>
+<line x1="970" y1="330" x2="970" y2="490" stroke="#6B7280" stroke-width="3"/>
+<line x1="450" y1="514" x2="90" y2="637" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="514" x2="210" y2="637" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="514" x2="330" y2="637" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="514" x2="450" y2="637" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="514" x2="570" y2="637" stroke="#6B7280" stroke-width="2"/>
+<line x1="450" y1="514" x2="690" y2="637" stroke="#6B7280" stroke-width="2"/>
+<line x1="970" y1="514" x2="970" y2="637" stroke="#6B7280" stroke-width="2"/>
+<text x="585.0" y="114" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">203.0.113.0/24</text>
+<text x="460" y="205" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">198.51.100.0/30</text>
+<text x="460" y="221" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">R1 translates inside addresses (PAT)</text>
+<text x="442" y="168" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G0/0/0</text>
+<text x="442" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G0/0/0</text>
+<text x="710.0" y="320" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10.0.12.0/30</text>
+<text x="710.0" y="350" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">OSPF area 0, MD5 authentication</text>
+<text x="520" y="324" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G0/0/2</text>
+<text x="900" y="324" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="end" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G0/0/0</text>
+<text x="460" y="376" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G0/0/1</text>
+<text x="460" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">802.1Q trunk: VLANs 10, 20, 30, 99</text>
+<text x="460" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">native VLAN 999, DTP off</text>
+<text x="460" y="460" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Gi0/1</text>
+<text x="980" y="376" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G0/0/1</text>
+<text x="980" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">802.1Q trunk: VLANs 40, 99</text>
+<text x="980" y="424.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">native VLAN 999, DTP off</text>
+<text x="980" y="460" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Gi0/1</text>
+<text x="190.8" y="602.56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/1</text>
+<text x="277.20000000000005" y="602.56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/2</text>
+<text x="363.6" y="602.56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/3</text>
+<text x="450.0" y="602.56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/4</text>
+<text x="536.4" y="602.56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/5</text>
+<text x="622.8" y="602.56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/6</text>
+<text x="978" y="584.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4B5563" text-anchor="start" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Fa0/1</text>
+<rect x="388.0" y="94.0" width="124" height="56" rx="28" fill="#1E3A5F"/>
+<text x="450" y="120" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ISP</text>
+<text x="450" y="138" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#C7D2FE" text-anchor="middle">ISR4331</text>
+<rect x="664.0" y="89.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="664.0" y="89.0" width="112" height="8" rx="4" fill="#9CA3AF"/>
+<text x="720" y="118" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Public-Web</text>
+<text x="720" y="134" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9CA3AF" text-anchor="middle">Internet</text>
+<text x="720" y="148" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">203.0.113.10</text>
+<rect x="388.0" y="302.0" width="124" height="56" rx="28" fill="#1E3A5F"/>
+<text x="450" y="328" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">R1</text>
+<text x="450" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#C7D2FE" text-anchor="middle">ISR4331 · HQ edge</text>
+<rect x="908.0" y="302.0" width="124" height="56" rx="28" fill="#1E3A5F"/>
+<text x="970" y="328" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">R2</text>
+<text x="970" y="346" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#C7D2FE" text-anchor="middle">ISR4331 · branch</text>
+<rect x="362.0" y="466.0" width="176" height="48" rx="8" fill="#0F766E"/>
+<text x="450" y="488" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SW1</text>
+<text x="450" y="505" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#CCFBF1" text-anchor="middle">2960-24TT · 10.10.99.2</text>
+<rect x="882.0" y="466.0" width="176" height="48" rx="8" fill="#0F766E"/>
+<text x="970" y="488" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SW2</text>
+<text x="970" y="505" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#CCFBF1" text-anchor="middle">2960-24TT · 10.20.99.2</text>
+<rect x="34.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<rect x="34.0" y="637.0" width="112" height="8" rx="4" fill="#2563EB"/>
+<text x="90" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Staff-PC1</text>
+<text x="90" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">VLAN 10</text>
+<text x="90" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">DHCP</text>
+<rect x="154.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<rect x="154.0" y="637.0" width="112" height="8" rx="4" fill="#2563EB"/>
+<text x="210" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Staff-PC2</text>
+<text x="210" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">VLAN 10</text>
+<text x="210" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">DHCP</text>
+<rect x="274.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<rect x="274.0" y="637.0" width="112" height="8" rx="4" fill="#7C3AED"/>
+<text x="330" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Web-Srv</text>
+<text x="330" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7C3AED" text-anchor="middle">VLAN 20</text>
+<text x="330" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">10.10.20.10</text>
+<rect x="394.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<rect x="394.0" y="637.0" width="112" height="8" rx="4" fill="#7C3AED"/>
+<text x="450" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Log-Srv</text>
+<text x="450" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7C3AED" text-anchor="middle">VLAN 20</text>
+<text x="450" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">10.10.20.20</text>
+<rect x="514.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<rect x="514.0" y="637.0" width="112" height="8" rx="4" fill="#EA580C"/>
+<text x="570" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Guest-Laptop</text>
+<text x="570" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#EA580C" text-anchor="middle">VLAN 30</text>
+<text x="570" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">DHCP</text>
+<rect x="634.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+<rect x="634.0" y="637.0" width="112" height="8" rx="4" fill="#059669"/>
+<text x="690" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Admin-PC</text>
+<text x="690" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#059669" text-anchor="middle">VLAN 99</text>
+<text x="690" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">10.10.99.10</text>
+<rect x="914.0" y="637.0" width="112" height="66" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<rect x="914.0" y="637.0" width="112" height="8" rx="4" fill="#2563EB"/>
+<text x="970" y="666" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">Branch-PC1</text>
+<text x="970" y="682" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">VLAN 40</text>
+<text x="970" y="696" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#4B5563" text-anchor="middle">DHCP</text>
+<text x="40" y="742" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F2937" text-anchor="start">VLANs:</text>
+<rect x="96" y="730" width="14" height="14" rx="3" fill="#2563EB"/>
+<text x="116" y="742" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1F2937" text-anchor="start">10 Staff / 40 Branch staff</text>
+<rect x="297.6" y="730" width="14" height="14" rx="3" fill="#7C3AED"/>
+<text x="317.6" y="742" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1F2937" text-anchor="start">20 Servers</text>
+<rect x="393.6" y="730" width="14" height="14" rx="3" fill="#EA580C"/>
+<text x="413.6" y="742" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1F2937" text-anchor="start">30 Guest</text>
+<rect x="476.40000000000003" y="730" width="14" height="14" rx="3" fill="#059669"/>
+<text x="496.40000000000003" y="742" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1F2937" text-anchor="start">99 Management</text>
+<text x="40" y="764" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#4B5563" text-anchor="start">Unused ports: VLAN 999, shut down. Rogue-Laptop and Rogue-DHCP are added only during attack tests T1 and T2.</text>
+</svg>
