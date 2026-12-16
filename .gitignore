@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Backups left by editors and the redact script
+*.bak
+*~
+
+# Packet Tracer autosave and backup files
+*.pkt.bak
+*.pka.bak
